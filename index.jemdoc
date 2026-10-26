@@ -1,0 +1,119 @@
+# jemdoc: nofooter
+# jemdoc: addcss{css/jemdoc.css}
+# jemdoc: addcss{css/jemdoc_yuzhe.css}
+# jemdoc: addcss{ccs/myMiddle.css}
+# jemdoc: title{Shuo YIN -- CSE CUHK}
+
+
+~~~
+{}{img_left}{img/yinshuo.jpg}{}{150}{Shuo YIN}
+= Shuo YIN
+
+*Ph.D. Student*  
+[http://www.cse.cuhk.edu.hk Department of Computer Science and Engineering] \n
+[http://www.cuhk.edu.hk/english/index.html The Chinese University of Hong Kong] \n
+*Supervisor*: [http://www.cse.cuhk.edu.hk/~byu/ Prof. Bei YU] \n
+*Email*:syin22@cse.cuhk.edu.hk\n
+{{<a href="https://github.com/SawyDust1228" target="<u>blank"><img src="img/github-3.png" height=30></a>  }} {{<a href="https://www.linkedin.com/in/shuo-yin-59156224a/" target="<u>blank"><img src="img/linkedin.png" height=30></a>  }} \n  
+# *[http://sxchen.cn/resource/cv_Shixin_CHEN.pdf CV/Resume]* \n
+~~~
+
+== Biography
+I am a second-year Ph.D. Student at [http://www.cse.cuhk.edu.hk the Department of Computer Science and Engineering], [http://www.cuhk.edu.hk the Chinese University of Hong Kong (CUHK)],
+under the supervision of [http://www.cse.cuhk.edu.hk/~byu/ Prof. Bei Yu] and [http://www.cs.nthu.edu.tw/~tyho/ Prof. Tsung-Yi Ho] (co-advisor) since Fall 2022. Prior to that, I obtained my B.Eng. degree from [http://hc.buaa.edu.cn/ Shenyuan Honors College], [https://ev.buaa.edu.cn/ Beihang University] under the supervision of [https://wayxing.github.io/ Prof. Wei XING] in 2022.\n 
+
+Besides research, I love playing tabletop game and CSGO in my spare time.
+
+== Recent News
+~~~
+- Jun 2025: *Congratulation!* Our work on GPU accelerated contour tracing is published on IEEE/ACM International Conference on Computer-Aided Design (ICCAD)!
+# - Jul/2022: One paper has submitted to IEEE\/ACM Asia and South Pacific Design Automation Conferenc (ASP-DAC). Waiting for some good news!
+# - Jun/2022: I graduate from Beihang Univeristy! Thanks to all the friends I met in Beihang University during my undergraduate time!
+# - May/2022: One paper has submitted to IEEE\/ACM International Conference on Computer-Aided Design (ICCAD). Waiting for some good news!
+#- Feb/2022: *Congratulation!* Our work on yield optimization is published on IEEE\/ACM Design Automation Conference (DAC)!
+~~~
+
+
+== Research Interest
+- PL/Compiler Design for Hardware
+- Large Scale GPU Parallelization for EDA
+
+== Publication
+
+- \[C11\] *Shuo Yin*, Jiahao Xu, Jiaxi Jiang, Mingjun Li, Yuzhe Ma, Tsung-Yi Ho, Bei Yu, “G-Contour: GPU Accelerated Contour Tracing For Large-Scale Layouts”, IEEE/ACM International Conference on Computer-Aided Design (ICCAD), Munich, Oct. 26–30, 2025.
+
+- \[C10\] Yiwen Wu∗, Yuyang Chen∗, *Shuo Yin*, Nan Wang, Tao Wu, Xuming He, Hao Geng, Jingyi Yu, “LVM-MO: A Large Vision Model Pioneer for Full-Chip Mask Optimization”, ACM/IEEE Design Automation Conference (DAC), San Francisco, Jun. 22–25, 2025. *(Best Paper Award Nomination)*
+
+- \[C9\] Zixiao Wang, Jieya Zhou, Su Zheng, *Shuo Yin*, Kaichao Liang, Shoubo Hu, Xiao Chen, Bei Yu, “TorchResist: Open-source differentiable resist simulator”, SPIE Advanced Lithography + Patterning, San Jose, Feb. 23–27, 2025.
+
+- \[C8\] Lancheng Zou, Wenqian Zhao, *Shuo Yin*, Chen Bai, Qi Sun, Bei Yu, “BiE: Bi-Exponent Block Floating-Point for Large Language Models Quantization”, International Conference on Machine Learning (ICML), Vienna, Jul. 21–27, 2024.
+
+- \[C7\] Mingjun Li, Pengjia Li, *Shuo Yin*, Shixin Chen, Beichen Li, Chong Tong, Jianlei Yang, Tinghuan Chen, Bei Yu, “WinoGen: A Highly Configurable Winograd Convolution IP Generator for Efficient CNN Acceleration on FPGA”, ACM/IEEE Design Automation Conference (DAC), San Francisco, Jun. 23–27, 2024.
+
+- \[C6\] *Shuo Yin*, Wenqian Zhao, Li Xie, Hong Chen, Yuzhe Ma, Tsung-Yi Ho, Bei Yu, “FuILT: Full Chip ILT System With Boundary Healing”, ACM International Symposium on Physical Design (ISPD), Taipei, Mar. 12–15, 2024.
+
+- \[C5\]Wenqian Zhao, *Shuo Yin*, Chen Bai, Zixiao Wang, Bei Yu, “BAQE: A Backend-Adaptive DNN Quantization Flow”, International Conference on Computer Vision (ICCV) - LBQNN Workshop (Oral), Oct. 2-7, 2023.
+
+- \[C4\] Yang Bai, Wenqian Zhao, *Shuo Yin*, Zixiao Wang, Bei Yu, “ATFormer: A Learned Performance Model with Transfer Learning Across Devices for Large-Scale Transformers”, Empirical Methods in Natural Language Processing (EMNLP), Singapore, Dec. 06–10, 2023.
+
+- \[C3\] Shixin Chen, Su Zheng, Chen Bai, Wenqian Zhao, *Shuo Yin*, Yang Bai, Bei Yu, “SoC-Tuner: An Importance-guided Exploration Framework for DNN-targeting SoC Design”, IEEE/ACM Asian and South Pacific Design Automation Conference (ASPDAC), Jan. 22-25, 2024.
+
+- \[C2\] *Shuo Yin*, GuoHao Dai, Wei W. Xing, “High Dimensional Yield Estimation using Shrinkage Deep Features and Maximization of Integral Entropy Reduction”, IEEE/ACM Asian and South Pacific Design Automation Conference (ASP-DAC), Tokyo Odaiba Miraikan, Japan, Jan. 16-19, 2023. ([https://github.com/SawyDust1228/HSIC-DKL-Yield-Estimation code])
+
+- \[C1\] *Shuo Yin*, Xiang Jin, Linxu Shi, Kang Wang, Wei W. Xing, “Efficient Bayesian Yield Analysis and Optimization with Active Learning”, ACM/IEEE Design Automation Conference (DAC), San Francisco, CA, Jul. 10-14, 2022.
+
+- \[J4\] Lancheng Zou, *Shuo Yin*, Mingjun Li, Mingzi Wang, Chen Bai, Wenqian Zhao, Bei Yu, “Oiso: Outlier-isolated Data Format for Low-bit Large Language Model Quantization”, accepted by IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD).
+
+- \[J3\] Jiahao Xu, Zhuolun He, *Shuo Yin*, Yuan Pu, Wenjian Yu, Bei Yu, “EasyMRC: Efficient Mask Rule Checking via Representative Edge Sampling”, ACM Transactions on Design Automation of Electronic Systems (TODAES), vol. 30, no. 03, pp. 47:1–47:19, 2025.
+
+- \[J2\] Ziyang Yu, Su Zheng, Wenqian Zhao, *Shuo Yin*, Xiaoxiao Liang, Guojin Chen, Yuzhe Ma, Bei Yu, Martin D.F. Wong, “RuleLearner: OPC Rule Extraction from Inverse Lithography Technique Engine”, IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD), vol. 44, no. 05, pp. 1915–1927, 2025.
+
+- \[J1\] Wenqian Zhao, *Shuo Yin*, Chen Bai, Zixiao Wang, Bei Yu, “BAQE: Backend-Adaptive DNN Deployment via Synchronous Bayesian Quantization and Hardware Configuration Exploration”, IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD), vol. 44, no. 04, pp. 1394–1405, 2025.
+
+
+#- Looking forward to some good news.
+
+== Education
+- Ph.D. The Chinese University of Hong Kong (CUHK), Aug/2022 - Now
+- B.Eng. (Honor Degree), Beihang University (BUAA), Sep\/2018 - Jun\/2022
+
+== Selected Awards
+~~~
+{}{table}{noborder}
+ 
+Full Postgraduate Studentship                                                 | The Chinese University of Hong Kong                                                      | 2022-2026||
+3rd Place Award in CAD Contest ICCAD                                                | The Chinese University of Hong Kong                                               | 2022||
+# Third Prize, Intergrated Circuit EDA Elite Challenge                          | Beihang University                                                            | 2022||
+# Meritorious Winner (With Yuxin WANG, Siqi WANG), MCM/ICM                         | Beihang University                                                            | 2021||
+# Outstanding Scholarship (10%)                                                   |Beihang University                                                       |2021||
+# First Prize, National College Mathematics Competition                       |Beihang University                                                                  | 2019||
+~~~
+ 
+ 
+== Experiences
+#*[https://smartmore.global/ SmartMore Co.Ltd]*
+#- Research Intern, Heterogeneous Computing Group
+#- Jul. 2021 – Now, Shen Zhen site
+#- Topic: Hardware&Software Co-Optimization
+
+*[https://www.hku.hk/ The University of Hong Kong]*
+- Research Assistant, [http://canlab.hku.hk/ CANLab], Department of Electrical and Electronic Engineering
+- Jun\/2021 - Sep\/2021,
+- Topic: Application of Memristor
+
+*[https://engineering.lehigh.edu/ece Lehigh University]*
+- Research Assistant, supervised by [https://wordpress.lehigh.edu/guo/ Prof. XiaoChen GUO]
+- Dec\/2020 - Dec\/2021,
+- Topic: Accelerator for Sparse Matrix Multiplication
+
+== Skills
+- Languages: C\/C\+\+, Verilog, Python, Java, Chisel 
+- Tools    : Xilinx Vivado, PyTorch, LaTeX
+- Hobbies  : Bamboo Flute, Drum, Frisbee
+
+#== Presentations
+#- A Brief Introduction to Chisel ([http://sxchen.cn/resource/slides/Chisel-intro.pdf sildes])
+#- A Brief Introduction to Gemmini ([http://sxchen.cn/resource/slides/Intro_to_Gemmini.pdf slides])
+#- Design of DNN Accelerator Based on Winograd Algorithm using Chisel ([http://sxchen.cn/resource/slides/Winograd_Accelerator.pdf slides])
+
+
