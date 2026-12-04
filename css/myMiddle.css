@@ -102,9 +102,20 @@ h1, h2, h3, a, a > tt {
 .education-logo {
   grid-area: logo;
   align-self: center;
-  height: 3.5rem;
+  justify-self: center;
   width: 100%;
+  aspect-ratio: 8 / 7;
+  height: auto;
   object-fit: contain;
+}
+
+/* Compensate for the white margins in each school's source artwork. */
+.education-logo--kth {
+  clip-path: inset(12% 16%);
+  transform: scale(1.28);
+}
+.education-logo--scut {
+  transform: scale(0.84);
 }
 
 @media (max-width: 700px) {
