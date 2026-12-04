@@ -110,6 +110,10 @@ h1, h2, h3, a, a > tt {
 }
 
 /* Compensate for the white margins in each school's source artwork. */
+.education-logo--cuhk {
+  align-self: start;
+  transform: translateY(-0.2rem);
+}
 .education-logo--kth {
   clip-path: inset(12% 16%);
   transform: scale(1.28);
