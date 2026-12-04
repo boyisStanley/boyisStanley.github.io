@@ -101,7 +101,7 @@ h1, h2, h3, a, a > tt {
 .education-date { grid-area: dates; text-align: right; }
 .education-logo {
   grid-area: logo;
-  align-self: center;
+  align-self: start;
   justify-self: center;
   width: 100%;
   aspect-ratio: 8 / 7;
@@ -111,7 +111,6 @@ h1, h2, h3, a, a > tt {
 
 /* Compensate for the white margins in each school's source artwork. */
 .education-logo--cuhk {
-  align-self: start;
   transform: translateY(-0.2rem);
 }
 .education-logo--kth {
@@ -120,6 +119,11 @@ h1, h2, h3, a, a > tt {
 }
 .education-logo--scut {
   transform: scale(0.84);
+}
+
+/* Allow for the taller visible KTH crest when spacing the next row. */
+@media (min-width: 701px) {
+  .education-list > li:has(.education-logo--kth) { margin-bottom: 0.7rem; }
 }
 
 @media (max-width: 700px) {
